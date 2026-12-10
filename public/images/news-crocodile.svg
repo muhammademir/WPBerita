@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450' width='800' height='450'>
+  <defs>
+    <linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='#1b4332'/>
+      <stop offset='100%' stop-color='#40916c'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='450' fill='url(#g)'/>
+  <circle cx='660' cy='90' r='140' fill='#d8f3dc' opacity='0.14'/>
+  <circle cx='140' cy='390' r='180' fill='#ffffff' opacity='0.06'/>
+  <rect x='48' y='285' width='196' height='32' rx='4' fill='#d8f3dc'/>
+  <text x='62' y='306' fill='#1b4332' font-family='Arial, sans-serif' font-size='14' font-weight='700' letter-spacing='1'>EVAKUASI DAMKAR</text>
+  <text x='48' y='360' fill='#ffffff' font-family='Arial, sans-serif' font-size='30' font-weight='700'>Persawahan Bantargebang</text>
+  <rect x='48' y='382' width='96' height='4' rx='2' fill='#d8f3dc'/>
+</svg>
