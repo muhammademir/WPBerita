@@ -34,11 +34,12 @@ Selama proses pengerjaan, terdapat beberapa keluaran AI yang bermasalah atau kur
 ### Dikerjakan Secara Mandiri
 - Menginisialisasi proyek Next.js (`create-next-app`), mengatur repositori GitHub Public, serta melakukan manajemen commit bertahap.
 - Menyiapkan salinan desain Figma agar dapat diakses dan memverifikasi kesesuaian visualnya dengan brief PDF.
+- Membangun komponen UI reusable, halaman Index (`src/app/page.tsx`), halaman Detail Berita (`src/app/news/[slug]/page.tsx`), dan komponen interaktif (`VideoPlayer`, `CommentSection`, `ProKontraWidget`).
 - Menjalankan dan menguji aplikasi langsung di browser (`localhost:3000`) pada berbagai ukuran layar, menguji Dark Mode, memeriksa DevTools Console dan Lighthouse audit, serta mengidentifikasi masalah gambar rusak, pemutar video, scrollbar navbar, dan error runtime.
 - Melakukan review kode, meninjau temuan audit keamanan, dan menyetujui perbaikan sebelum implementasi akhir.
 
 ### Dibantu oleh AI
 - Membaca variabel warna, skala font, dan dimensi layout dari file Figma.
 - Menyusun skema TypeScript (`src/types/news.ts`), mock data `src/data/news.json` (karena JSON dari brief tidak terlampir), serta helper query di `src/lib/news.ts`.
-- Membangun komponen UI reusable, halaman Index (`src/app/page.tsx`), halaman Detail Berita (`src/app/news/[slug]/page.tsx`), dan komponen interaktif (`VideoPlayer`, `CommentSection`, `ProKontraWidget`).
 - Melakukan refactoring optimasi payload RSC, audit keamanan pre-launch, serta konfigurasi security headers di `next.config.ts`.
+
