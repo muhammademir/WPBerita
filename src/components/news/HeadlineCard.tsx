@@ -10,7 +10,7 @@ interface HeadlineCardProps {
 export function HeadlineCard({ article, relatedArticles }: HeadlineCardProps) {
   return (
     <section aria-label="Berita Utama Headline" className="overflow-hidden rounded-card shadow-card">
-      <Link href={`/news/${article.slug}`} className="group relative block aspect-[16/10] w-full overflow-hidden bg-night-black">
+      <Link href={`/news/${article.slug}`} className="group relative block aspect-[4/3] w-full overflow-hidden bg-night-black sm:aspect-[16/10]">
         <Image
           src={article.image}
           alt={article.title}

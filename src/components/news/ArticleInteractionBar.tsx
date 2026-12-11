@@ -7,12 +7,14 @@ interface ArticleInteractionBarProps {
   initialLikes: number;
   commentsCount: number;
   title: string;
+  centered?: boolean;
 }
 
 export function ArticleInteractionBar({
   initialLikes,
   commentsCount,
   title,
+  centered = false,
 }: ArticleInteractionBarProps) {
   const [liked, setLiked] = useState(false);
   const [bookmarked, setBookmarked] = useState(false);
@@ -36,7 +38,11 @@ export function ArticleInteractionBar({
   };
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-3 border-y border-border-subtle py-3">
+    <div
+      className={`flex flex-wrap items-center border-y border-border-subtle py-3 ${
+        centered ? "justify-center gap-3 sm:gap-5" : "justify-between gap-3"
+      }`}
+    >
       <div className="flex items-center gap-2 sm:gap-3">
         <button
           type="button"

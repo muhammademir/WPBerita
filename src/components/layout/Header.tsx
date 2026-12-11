@@ -32,12 +32,12 @@ export function Header() {
           aria-label="Kanal Berita"
           className="bg-detik-gradient overflow-x-auto rounded-t-md"
         >
-          <ul className="flex min-w-max items-center justify-between gap-1 px-3 py-2.5 text-sm-ui font-semibold text-white">
+          <ul className="flex min-w-max items-center justify-between gap-0.5 px-2.5 py-2.5 text-2xs font-semibold text-white lg:gap-1 lg:px-3 lg:text-sm-ui">
             {navChannels.map((channel) => (
               <li key={channel.label}>
                 <Link
                   href={channel.href}
-                  className={`inline-flex items-center gap-1 rounded px-2 py-1 transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-white ${
+                  className={`inline-flex items-center gap-1 rounded px-1.5 py-1 transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-white lg:px-2 ${
                     channel.isDropdown ? "text-detik-yellow" : "text-white"
                   }`}
                 >

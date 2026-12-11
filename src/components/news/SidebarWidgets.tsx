@@ -46,6 +46,7 @@ export function SidebarWidgets({
               src={dataset.livestream.thumbnail}
               alt={dataset.livestream.title}
               fill
+              loading="eager"
               className="object-cover"
             />
           </div>

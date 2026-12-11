@@ -2,14 +2,17 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { ArticleInteractionBar } from "@/components/news/ArticleInteractionBar";
 import { CommentSection } from "@/components/news/CommentSection";
 import { NewsCard } from "@/components/news/NewsCard";
+import { ReadingProgress } from "@/components/news/ReadingProgress";
 import { SidebarWidgets } from "@/components/news/SidebarWidgets";
 import { TableOfContents } from "@/components/news/TableOfContents";
 import { AdSlot } from "@/components/ui/AdSlot";
+import { BackToTop } from "@/components/ui/BackToTop";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TagList } from "@/components/ui/TagList";
@@ -149,7 +152,7 @@ function renderContentBlock(block: ArticleBlock, index: number) {
   }
 }
 
-export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
+async function NewsDetailContent({ params }: NewsDetailPageProps) {
   const { slug } = await params;
   const article = getArticleBySlug(slug);
 
@@ -161,10 +164,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
   const otherArticles = getOtherArticles(article.slug, 6);
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <Header />
-
-      <main className="mx-auto w-full max-w-main flex-1 px-4 pt-4 pb-8 xl:px-0">
+    <main className="mx-auto w-full max-w-main flex-1 px-4 pt-4 pb-8 xl:px-0">
         {/* Promobox Top Slot (Desktop) */}
         <div className="mb-5 hidden md:block">
           <AdSlot variant="promobox" label="PROMOBOX 400x250" />
@@ -187,7 +187,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
           <div className="flex flex-col gap-section">
             <article>
               {/* Header Detail */}
-              <header className="text-center sm:text-left">
+              <header className="text-center">
                 <h1 className="text-lg-ui font-bold text-detik-blue sm:text-xl-ui dark:text-detik-sky">
                   {article.title}
                 </h1>
@@ -209,6 +209,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
                     initialLikes={article.likesCount}
                     commentsCount={article.commentsCount}
                     title={article.title}
+                    centered
                   />
                 </div>
               </header>
@@ -309,8 +310,25 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
           />
         </div>
       </main>
+  );
+}
 
+export default function NewsDetailPage({ params }: NewsDetailPageProps) {
+  return (
+    <div className="flex min-h-screen flex-col">
+      <ReadingProgress />
+      <Header />
+      <Suspense
+        fallback={
+          <main className="mx-auto w-full max-w-main flex-1 px-4 py-8 text-sm-ui text-fg-muted xl:px-0">
+            Memuat detail berita...
+          </main>
+        }
+      >
+        <NewsDetailContent params={params} />
+      </Suspense>
       <Footer />
+      <BackToTop />
     </div>
   );
 }

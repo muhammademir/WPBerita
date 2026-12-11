@@ -93,6 +93,24 @@ export function HeaderControls({
 
           {/* Right: Actions + Dark Mode Toggle */}
           <div className="flex items-center gap-2 border-l border-border-subtle pl-3">
+            <button
+              type="button"
+              onClick={() => setIsDrawerOpen(true)}
+              aria-label="Buka pencarian berita"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-pill border border-border-default bg-bg-subtle text-fg-primary transition-colors hover:border-detik-blue hover:text-detik-blue sm:hidden"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                className="h-4 w-4"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m21 21-4.35-4.35" />
+              </svg>
+            </button>
             <ThemeToggle />
             <Link
               href="/#daftar"

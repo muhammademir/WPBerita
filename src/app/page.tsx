@@ -9,6 +9,7 @@ import { HeadlineCard } from "@/components/news/HeadlineCard";
 import { NewsCard } from "@/components/news/NewsCard";
 import { SidebarWidgets } from "@/components/news/SidebarWidgets";
 import { StoryCarousel } from "@/components/news/StoryCarousel";
+import { BackToTop } from "@/components/ui/BackToTop";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import {
   getArticlesByMediaType,
@@ -215,6 +216,7 @@ export default function HomePage({ searchParams }: HomePageProps) {
         <IndexContent searchParams={searchParams} />
       </Suspense>
       <Footer />
+      <BackToTop />
     </div>
   );
 }
