@@ -1,15 +1,10 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450' width='800' height='450'>
-  <defs>
-    <linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'>
-      <stop offset='0%' stop-color='#1d3557'/>
-      <stop offset='100%' stop-color='#457b9d'/>
-    </linearGradient>
-  </defs>
-  <rect width='800' height='450' fill='url(#g)'/>
-  <circle cx='660' cy='90' r='140' fill='#f1faee' opacity='0.14'/>
-  <circle cx='140' cy='390' r='180' fill='#ffffff' opacity='0.06'/>
-  <rect x='48' y='285' width='196' height='32' rx='4' fill='#f1faee'/>
-  <text x='62' y='306' fill='#1d3557' font-family='Arial, sans-serif' font-size='14' font-weight='700' letter-spacing='1'>PERKOTAAN</text>
-  <text x='48' y='360' fill='#ffffff' font-family='Arial, sans-serif' font-size='30' font-weight='700'>Ruang Publik Jakarta</text>
-  <rect x='48' y='382' width='96' height='4' rx='2' fill='#f1faee'/>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'>
+    <defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#1d3557'/><stop offset='100%' stop-color='#457b9d'/></linearGradient></defs>
+    <rect width='800' height='450' fill='url(#g)'/>
+    <rect x='70' y='190' width='90' height='260' fill='#142742'/>
+    <rect x='190' y='110' width='120' height='340' fill='#1d3557'/>
+    <rect x='340' y='150' width='110' height='300' fill='#0f213b'/>
+    <rect x='480' y='95' width='130' height='355' fill='#26466d'/>
+    <rect x='635' y='180' width='95' height='270' fill='#142742'/>
+    <rect y='380' width='800' height='70' fill='#75b72e' opacity='0.35'/>
+  </svg>

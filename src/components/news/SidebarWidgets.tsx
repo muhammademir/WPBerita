@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { NewsCard } from "@/components/news/NewsCard";
 import { ProKontraWidget } from "@/components/news/ProKontraWidget";
+import { VideoPlayer } from "@/components/news/VideoPlayer";
 import { AdSlot } from "@/components/ui/AdSlot";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TagList } from "@/components/ui/TagList";
@@ -41,15 +41,12 @@ export function SidebarWidgets({
             <span aria-hidden="true" className="text-white/70">&rsaquo;</span>
           </div>
 
-          <div className="relative aspect-video w-full bg-black">
-            <Image
-              src={dataset.livestream.thumbnail}
-              alt={dataset.livestream.title}
-              fill
-              loading="eager"
-              className="object-cover"
-            />
-          </div>
+          <VideoPlayer
+            title={dataset.livestream.title}
+            thumbnail={dataset.livestream.thumbnail}
+            isLive
+            compact
+          />
 
           <div className="p-4">
             <p className="text-[11px] font-bold uppercase tracking-label text-detik-yellow">

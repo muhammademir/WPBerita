@@ -23,7 +23,7 @@ export function StoryCarousel({ clips }: StoryCarouselProps) {
     <section aria-label="Sorotan Video Pendek" className="relative">
       <div
         ref={scrollRef}
-        className="flex gap-3 overflow-x-auto pb-2 scroll-smooth"
+        className="flex gap-3 overflow-x-auto pb-2 scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {clips.map((clip) => (
           <Link

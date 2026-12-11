@@ -11,6 +11,7 @@ import { NewsCard } from "@/components/news/NewsCard";
 import { ReadingProgress } from "@/components/news/ReadingProgress";
 import { SidebarWidgets } from "@/components/news/SidebarWidgets";
 import { TableOfContents } from "@/components/news/TableOfContents";
+import { VideoPlayer } from "@/components/news/VideoPlayer";
 import { AdSlot } from "@/components/ui/AdSlot";
 import { BackToTop } from "@/components/ui/BackToTop";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
@@ -113,30 +114,19 @@ function renderContentBlock(block: ArticleBlock, index: number) {
 
     case "video_embed":
       return (
-        <div
+        <figure
           key={`video-${index}`}
           className="my-6 overflow-hidden rounded-card border border-border-subtle bg-night-black text-white shadow-card"
         >
-          <div className="relative aspect-video w-full">
-            <Image
-              src={block.thumbnail}
-              alt={block.title}
-              fill
-              className="object-cover opacity-85"
-            />
-            <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/35 p-4 text-center">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-pill bg-detik-red-bright text-white shadow-card">
-                &#9654;
-              </span>
-              <p className="mt-2 max-w-sm font-sans text-sm-ui font-bold">
-                {block.title}
-              </p>
-              <span className="mt-1 rounded bg-black/70 px-2 py-0.5 font-sans text-[11px]">
-                Durasi {block.duration}
-              </span>
-            </div>
-          </div>
-        </div>
+          <VideoPlayer
+            title={block.title}
+            thumbnail={block.thumbnail}
+            duration={block.duration}
+          />
+          <figcaption className="bg-night-black px-3.5 py-2.5 font-sans text-2xs font-semibold text-white/90">
+            {block.title}
+          </figcaption>
+        </figure>
       );
 
     case "paragraph":

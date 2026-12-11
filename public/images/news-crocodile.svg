@@ -1,15 +1,12 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450' width='800' height='450'>
-  <defs>
-    <linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'>
-      <stop offset='0%' stop-color='#1b4332'/>
-      <stop offset='100%' stop-color='#40916c'/>
-    </linearGradient>
-  </defs>
-  <rect width='800' height='450' fill='url(#g)'/>
-  <circle cx='660' cy='90' r='140' fill='#d8f3dc' opacity='0.14'/>
-  <circle cx='140' cy='390' r='180' fill='#ffffff' opacity='0.06'/>
-  <rect x='48' y='285' width='196' height='32' rx='4' fill='#d8f3dc'/>
-  <text x='62' y='306' fill='#1b4332' font-family='Arial, sans-serif' font-size='14' font-weight='700' letter-spacing='1'>EVAKUASI DAMKAR</text>
-  <text x='48' y='360' fill='#ffffff' font-family='Arial, sans-serif' font-size='30' font-weight='700'>Persawahan Bantargebang</text>
-  <rect x='48' y='382' width='96' height='4' rx='2' fill='#d8f3dc'/>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'>
+    <defs><linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#1b4332'/><stop offset='100%' stop-color='#2d6a4f'/></linearGradient></defs>
+    <rect width='800' height='450' fill='url(#sky)'/>
+    <ellipse cx='420' cy='310' rx='360' ry='95' fill='#40916c' opacity='0.55'/>
+    <path d='M0 320 Q200 280 400 325 T800 310 L800 450 L0 450 Z' fill='#143628'/>
+    <path d='M180 290 Q320 245 480 278 Q560 295 630 282 Q560 315 440 318 Q280 320 180 290 Z' fill='#52796f'/>
+    <path d='M220 286 L255 268 L280 282 L315 266 L345 280 L385 265 L420 280' fill='none' stroke='#95d5b2' stroke-width='5' stroke-linecap='round'/>
+    <circle cx='535' cy='280' r='5' fill='#fcb715'/>
+    <g stroke='#74c69d' stroke-width='4' stroke-linecap='round' opacity='0.7'>
+      <path d='M90 420 Q105 330 85 240'/><path d='M110 420 Q130 340 120 260'/><path d='M670 430 Q655 340 680 250'/><path d='M700 430 Q720 350 710 270'/>
+    </g>
+  </svg>

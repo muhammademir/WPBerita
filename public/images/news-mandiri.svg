@@ -1,15 +1,18 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450' width='800' height='450'>
-  <defs>
-    <linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'>
-      <stop offset='0%' stop-color='#14213d'/>
-      <stop offset='100%' stop-color='#21409a'/>
-    </linearGradient>
-  </defs>
-  <rect width='800' height='450' fill='url(#g)'/>
-  <circle cx='660' cy='90' r='140' fill='#e3f5fe' opacity='0.14'/>
-  <circle cx='140' cy='390' r='180' fill='#ffffff' opacity='0.06'/>
-  <rect x='48' y='285' width='196' height='32' rx='4' fill='#e3f5fe'/>
-  <text x='62' y='306' fill='#14213d' font-family='Arial, sans-serif' font-size='14' font-weight='700' letter-spacing='1'>EKONOMI & PERBANKAN</text>
-  <text x='48' y='360' fill='#ffffff' font-family='Arial, sans-serif' font-size='30' font-weight='700'>Kawasan Bisnis SCBD</text>
-  <rect x='48' y='382' width='96' height='4' rx='2' fill='#e3f5fe'/>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'>
+    <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#102542'/><stop offset='100%' stop-color='#21409a'/></linearGradient></defs>
+    <rect width='800' height='450' fill='url(#bg)'/>
+    <circle cx='650' cy='110' r='90' fill='#fcb715' opacity='0.18'/>
+    <rect x='110' y='150' width='110' height='300' fill='#1b3b7a'/>
+    <rect x='245' y='85' width='145' height='365' fill='#007cbd'/>
+    <rect x='415' y='125' width='125' height='325' fill='#163172'/>
+    <rect x='565' y='185' width='115' height='265' fill='#274c9c'/>
+    <g fill='#e3f5fe' opacity='0.45'>
+      <rect x='268' y='110' width='22' height='16'/><rect x='305' y='110' width='22' height='16'/><rect x='342' y='110' width='22' height='16'/>
+      <rect x='268' y='142' width='22' height='16'/><rect x='305' y='142' width='22' height='16'/><rect x='342' y='142' width='22' height='16'/>
+      <rect x='268' y='174' width='22' height='16'/><rect x='305' y='174' width='22' height='16'/><rect x='342' y='174' width='22' height='16'/>
+      <rect x='438' y='150' width='24' height='16'/><rect x='480' y='150' width='24' height='16'/>
+      <rect x='438' y='182' width='24' height='16'/><rect x='480' y='182' width='24' height='16'/>
+    </g>
+    <rect y='395' width='800' height='55' fill='#09152b'/>
+    <path d='M0 395 L800 395' stroke='#fcb715' stroke-width='3' opacity='0.7'/>
+  </svg>

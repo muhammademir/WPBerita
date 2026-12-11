@@ -86,7 +86,7 @@ async function IndexContent({ searchParams }: HomePageProps) {
       {/* Berita Utama Top Strip */}
       {!hasFilter ? (
         <section aria-label="Berita Utama" className="mb-6">
-          <div className="grid grid-flow-col auto-cols-[180px] gap-4 overflow-x-auto pb-2 md:grid-flow-row md:auto-cols-auto md:grid-cols-5 md:overflow-visible md:pb-0">
+          <div className="grid grid-flow-col auto-cols-[180px] gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid-flow-row md:auto-cols-auto md:grid-cols-5 md:overflow-visible md:pb-0">
             {featuredStrip.map((article) => (
               <NewsCard key={article.id} article={article} variant="compact" />
             ))}

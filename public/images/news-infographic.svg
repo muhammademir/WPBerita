@@ -1,15 +1,9 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450' width='800' height='450'>
-  <defs>
-    <linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'>
-      <stop offset='0%' stop-color='#003049'/>
-      <stop offset='100%' stop-color='#007cbd'/>
-    </linearGradient>
-  </defs>
-  <rect width='800' height='450' fill='url(#g)'/>
-  <circle cx='660' cy='90' r='140' fill='#fcb715' opacity='0.14'/>
-  <circle cx='140' cy='390' r='180' fill='#ffffff' opacity='0.06'/>
-  <rect x='48' y='285' width='196' height='32' rx='4' fill='#fcb715'/>
-  <text x='62' y='306' fill='#003049' font-family='Arial, sans-serif' font-size='14' font-weight='700' letter-spacing='1'>INFOGRAFIS</text>
-  <text x='48' y='360' fill='#ffffff' font-family='Arial, sans-serif' font-size='30' font-weight='700'>Peta Jalur Alternatif</text>
-  <rect x='48' y='382' width='96' height='4' rx='2' fill='#fcb715'/>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'>
+    <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#003049'/><stop offset='100%' stop-color='#007cbd'/></linearGradient></defs>
+    <rect width='800' height='450' fill='url(#g)'/>
+    <path d='M90 340 Q240 160 400 260 T710 120' fill='none' stroke='#fcb715' stroke-width='8' stroke-linecap='round'/>
+    <circle cx='90' cy='340' r='12' fill='#ffffff'/><circle cx='400' cy='260' r='14' fill='#ef672f'/><circle cx='710' cy='120' r='14' fill='#75b72e'/>
+    <rect x='120' y='90' width='60' height='120' rx='6' fill='#ffffff' opacity='0.18'/>
+    <rect x='200' y='130' width='60' height='80' rx='6' fill='#ffffff' opacity='0.25'/>
+    <rect x='280' y='65' width='60' height='145' rx='6' fill='#fcb715' opacity='0.4'/>
+  </svg>
