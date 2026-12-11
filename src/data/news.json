@@ -1,0 +1,1043 @@
+{
+  "navChannels": [
+    { "label": "detikNews", "href": "/?kanal=detikNews" },
+    { "label": "detikFinance", "href": "/?kanal=detikFinance" },
+    { "label": "detikHot", "href": "/?kanal=detikHot" },
+    { "label": "detikInet", "href": "/?kanal=detikInet" },
+    { "label": "detikSport", "href": "/?kanal=detikSport" },
+    { "label": "detikOto", "href": "/?kanal=detikOto" },
+    { "label": "detikTravel", "href": "/?kanal=detikTravel" },
+    { "label": "detikFood", "href": "/?kanal=detikFood" },
+    { "label": "detikHealth", "href": "/?kanal=detikHealth" },
+    { "label": "Wolipop", "href": "/?kanal=Wolipop" },
+    { "label": "20Detik", "href": "/?kanal=20Detik" },
+    { "label": "Daerah", "href": "/?kanal=Daerah", "isDropdown": true }
+  ],
+  "subNavItems": [
+    { "label": "Adsmart", "href": "/#adsmart", "hasDot": true },
+    { "label": "Terpopuler", "href": "/#terpopuler" },
+    { "label": "Hoax or Not", "href": "/#hoax-or-not" },
+    { "label": "Suara Pembaca", "href": "/#suara-pembaca" }
+  ],
+  "popularTags": [
+    "Evakuasi Buaya Bekasi",
+    "Bank Mandiri",
+    "Arus Nataru",
+    "Liga Champions",
+    "KTT ASEAN",
+    "Cuaca Jabodetabek"
+  ],
+  "storyClips": [
+    {
+      "id": "clip-1",
+      "title": "Detik-detik Evakuasi Buaya 3 Meter di Sawah Bekasi",
+      "channel": "20Detik",
+      "image": "/images/news-crocodile.svg",
+      "slug": "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi"
+    },
+    {
+      "id": "clip-2",
+      "title": "Strategi Ekspansi Perbankan Nasional 2026",
+      "channel": "detikFinance",
+      "image": "/images/news-mandiri.svg",
+      "slug": "bank-mandiri-segarkan-komisaris-pertebal-pengawasan"
+    },
+    {
+      "id": "clip-3",
+      "title": "Rekayasa Lalu Lintas Korlantas Jelang Libur Akhir Tahun",
+      "channel": "detikNews",
+      "image": "/images/news-traffic.svg",
+      "slug": "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+    },
+    {
+      "id": "clip-4",
+      "title": "Catatan Gol dan Rekor Liga Champions Pekan Ini",
+      "channel": "detikSport",
+      "image": "/images/news-sport.svg",
+      "slug": "catatan-kemenangan-tertinggi-di-liga-champions"
+    },
+    {
+      "id": "clip-5",
+      "title": "Inovasi AI Lokal Ramaikan Bursa Startup Teknologi",
+      "channel": "detikInet",
+      "image": "/images/news-tech.svg",
+      "slug": "perkembangan-ekosistem-ai-dan-cloud-indonesia"
+    }
+  ],
+  "livestream": {
+    "label": "LIVE",
+    "title": "detikPagi: Update Arus Lalu Lintas & Sorotan Berita Nasional Hari Ini",
+    "thumbnail": "/images/news-live.svg",
+    "schedules": [
+      {
+        "id": "sch-1",
+        "time": "08:00 WIB",
+        "title": "Laporan Khusus: Kesiapan Jalur Tol Trans Jawa Jelang Nataru",
+        "isActive": true
+      },
+      {
+        "id": "sch-2",
+        "time": "09:30 WIB",
+        "title": "Dialog Ekonomi: Arah Kebijakan Perbankan & Kredit UMKM"
+      },
+      {
+        "id": "sch-3",
+        "time": "11:00 WIB",
+        "title": "Breaking Update: Prakiraan Cuaca Ekstrem BMKG di Jabodetabek"
+      },
+      {
+        "id": "sch-4",
+        "time": "13:00 WIB",
+        "title": "Highlight Olahraga & Jadwal Pertandingan Malam Ini"
+      }
+    ]
+  },
+  "proKontra": {
+    "id": "pk-1",
+    "question": "Setujukah Anda penerapan aturan pembatasan kendaraan pribadi saat libur panjang?",
+    "proPercentage": 64,
+    "kontraPercentage": 36,
+    "totalVotes": 1842,
+    "slug": "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+  },
+  "sidebarWidgets": [
+    {
+      "id": "hoax-or-not",
+      "title": "Hoax or Not",
+      "badge": "CEK FAKTA",
+      "accent": "red",
+      "items": [
+        {
+          "slug": "cek-fakta-pesan-berantai-banjir-bandang-jabodetabek",
+          "title": "[SALAH] Video Banjir Bandang Diklaim Terjadi di Pusat Kota Jakarta Pekan Ini",
+          "channel": "detikNews",
+          "relativeTime": "1 jam yang lalu",
+          "image": "/images/news-factcheck.svg"
+        },
+        {
+          "slug": "cek-fakta-bantuan-tunai-mengatasnamakan-kementerian",
+          "title": "[HOAKS] Tautan Pendaftaran Bantuan Sosial Mengatasnamakan Kementerian",
+          "channel": "detikNews",
+          "relativeTime": "3 jam yang lalu",
+          "image": "/images/news-tech.svg"
+        }
+      ]
+    },
+    {
+      "id": "pasang-mata",
+      "title": "Pasang Mata",
+      "accent": "orange",
+      "items": [
+        {
+          "slug": "warga-laporkan-genangan-di-ruas-jalan-arteri-bekasi",
+          "title": "Warga Laporkan Genangan di Ruas Jalan Arteri Usai Hujan Deras",
+          "channel": "PasangMata",
+          "relativeTime": "42 menit yang lalu",
+          "image": "/images/news-traffic.svg"
+        },
+        {
+          "slug": "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi",
+          "title": "Penampakan Buaya Besar di Area Persawahan Bantargebang",
+          "channel": "PasangMata",
+          "relativeTime": "2 jam yang lalu",
+          "image": "/images/news-crocodile.svg"
+        }
+      ]
+    },
+    {
+      "id": "suara-pembaca",
+      "title": "Suara Pembaca",
+      "accent": "blue",
+      "items": [
+        {
+          "slug": "keluhan-penerangan-jalan-umum-di-jalur-komuter",
+          "title": "Minimnya Penerangan Jalan Umum di Jalur Komuter Perlu Segera Ditangani",
+          "channel": "Suara Pembaca",
+          "relativeTime": "5 jam yang lalu",
+          "image": "/images/news-city.svg"
+        },
+        {
+          "slug": "apresiasi-layanan-cepat-petugas-pemadam-kebakaran",
+          "title": "Apresiasi Respons Cepat Petugas Damkar Tangani Laporan Warga",
+          "channel": "Suara Pembaca",
+          "relativeTime": "7 jam yang lalu",
+          "image": "/images/news-hero.svg"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-1",
+      "slug": "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi",
+      "title": "Damkar Butuh Waktu 2 Jam Saat Evakuasi Buaya Besar dari Sawah di Bekasi",
+      "summary": "Petugas Dinas Pemadam Kebakaran dan Penyelamatan Kota Bekasi mengevakuasi seekor buaya berukuran besar dari area persawahan warga di Bantargebang setelah laporan warga masuk.",
+      "channel": "detikNews",
+      "category": "Nasional",
+      "publishedAt": "Kamis, 11 Des 2026 01:15 WIB",
+      "relativeTime": "4 Menit yang lalu",
+      "author": "Putra Rusdi Kurniawan",
+      "editorInitials": "(prk/isa)",
+      "image": "/images/news-crocodile.svg",
+      "imageCaption": "Proses evakuasi buaya besar di area persawahan Bantargebang, Bekasi oleh petugas Damkar.",
+      "isHeadline": true,
+      "isPopular": true,
+      "popularRank": 1,
+      "mediaType": "article",
+      "likesCount": 1420,
+      "commentsCount": 89,
+      "tags": ["Bekasi", "Damkar Bekasi", "Evakuasi Buaya", "Bantargebang", "Peristiwa"],
+      "relatedSlugs": [
+        "hiiii-ada-buaya-besar-muncul-di-tengah-sawah-bantargebang-bekasi",
+        "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas",
+        "bank-mandiri-segarkan-komisaris-pertebal-pengawasan"
+      ],
+      "tableOfContents": [
+        { "id": "kronologi-penemuan", "label": "Kronologi Penemuan di Persawahan" },
+        { "id": "kendala-evakuasi", "label": "Kendala Medan Lumpur Saat Evakuasi" },
+        { "id": "penyerahan-bksda", "label": "Rencana Penyerahan ke BKSDA" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Petugas Dinas Pemadam Kebakaran dan Penyelamatan (Disdamkarmat) Kota Bekasi membutuhkan waktu sekitar dua jam untuk mengevakuasi seekor buaya berukuran besar dari area persawahan di Kecamatan Bantargebang."
+        },
+        {
+          "type": "read_also",
+          "title": "Hiiii... Ada Buaya Besar Muncul di Tengah Sawah Bantargebang Bekasi",
+          "slug": "hiiii-ada-buaya-besar-muncul-di-tengah-sawah-bantargebang-bekasi"
+        },
+        {
+          "type": "heading",
+          "id": "kronologi-penemuan",
+          "text": "Kronologi Penemuan di Persawahan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Keberadaan satwa liar tersebut pertama kali diketahui warga yang hendak memeriksa saluran irigasi sawah pada pagi hari. Warga segera melapor ke pos Damkar terdekat karena khawatir buaya berpindah ke permukiman."
+        },
+        {
+          "type": "heading",
+          "id": "kendala-evakuasi",
+          "text": "Kendala Medan Lumpur Saat Evakuasi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tim rescue yang diterjunkan ke lokasi harus berjibaku dengan medan lumpur yang cukup dalam serta vegetasi padi yang tinggi. Petugas menggunakan tali pengaman khusus dan penutup mata agar satwa tidak stres."
+        },
+        {
+          "type": "quote",
+          "text": "Medan sawah yang berlumpur membuat pergerakan tim harus ekstra hati-hati. Alhamdulillah setelah dua jam buaya berhasil diamankan tanpa ada warga maupun petugas yang terluka.",
+          "source": "Komandan Regu Rescue Disdamkarmat Kota Bekasi"
+        },
+        {
+          "type": "heading",
+          "id": "penyerahan-bksda",
+          "text": "Rencana Penyerahan ke BKSDA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Setelah berhasil diikat dan dievakuasi ke kendaraan operasional, buaya tersebut dibawa ke markas komando untuk pemeriksaan kondisi fisik sebelum diserahkan ke Balai Konservasi Sumber Daya Alam (BKSDA)."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-101",
+          "author": "Budi Santoso",
+          "avatarInitials": "BS",
+          "timeAgo": "12 menit lalu",
+          "content": "Salut untuk tim Damkar Bekasi yang sigap mengevakuasi tanpa melukai satwanya.",
+          "likes": 24,
+          "replies": 3
+        },
+        {
+          "id": "c-102",
+          "author": "Rina Marlina",
+          "avatarInitials": "RM",
+          "timeAgo": "25 menit lalu",
+          "content": "Perlu dicek juga aliran kali terdekat supaya tidak ada buaya lain yang masuk ke sawah warga.",
+          "likes": 15,
+          "replies": 1
+        }
+      ]
+    },
+    {
+      "id": "art-2",
+      "slug": "bank-mandiri-segarkan-komisaris-pertebal-pengawasan",
+      "title": "Bank Mandiri Segarkan Komisaris, Pertebal Pengawasan di Tengah Ekspansi",
+      "summary": "PT Bank Mandiri (Persero) Tbk melakukan penyegaran jajaran dewan komisaris guna memperkuat tata kelola dan pengawasan strategis di tengah laju ekspansi bisnis digital dan korporasi.",
+      "channel": "detikNews",
+      "category": "Ekonomi & Bisnis",
+      "publishedAt": "Senin, 05 Jul 2021 01:43 WIB",
+      "relativeTime": "18 Menit yang lalu",
+      "author": "Tiara Aliya Azahra",
+      "editorInitials": "(amw/isa)",
+      "image": "/images/news-mandiri.svg",
+      "imageCaption": "Gedung perkantoran Bank Mandiri di kawasan Sudirman Central Business District (SCBD), Jakarta.",
+      "isFeatured": true,
+      "isPopular": true,
+      "popularRank": 2,
+      "isEditorChoice": true,
+      "mediaType": "article",
+      "likesCount": 2048,
+      "commentsCount": 124,
+      "tags": ["Bank Mandiri", "Perbankan", "Komisaris BUMN", "Ekonomi", "Ekspansi Bisnis"],
+      "relatedSlugs": [
+        "strategi-digital-perbankan-dorong-transaksi-ritel",
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi",
+        "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+      ],
+      "tableOfContents": [
+        { "id": "keputusan-rupst", "label": "Keputusan Strategis Rapat Pemegang Saham" },
+        { "id": "fokus-pengawasan", "label": "Fokus Pengawasan Manajemen Risiko" },
+        { "id": "target-ekspansi", "label": "Arah Ekspansi Kredit & Digitalisasi" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - PT Bank Mandiri (Persero) Tbk resmi menyegarkan susunan dewan komisaris dalam rangka mempertebal fungsi pengawasan di tengah agenda ekspansi bisnis yang kian agresif pada tahun berjalan."
+        },
+        {
+          "type": "read_also",
+          "title": "Strategi Digital Perbankan Dorong Lonjakan Transaksi Ritel Nasional",
+          "slug": "strategi-digital-perbankan-dorong-transaksi-ritel"
+        },
+        {
+          "type": "heading",
+          "id": "keputusan-rupst",
+          "text": "Keputusan Strategis Rapat Pemegang Saham"
+        },
+        {
+          "type": "paragraph",
+          "text": "Penyegaran kepengurusan tersebut disepakati melalui forum pemegang saham dengan menempatkan figur-figur berpengalaman di bidang keuangan, tata kelola perusahaan, serta transformasi teknologi perbankan."
+        },
+        {
+          "type": "image",
+          "src": "/images/news-city.svg",
+          "alt": "Kawasan pusat bisnis Jakarta",
+          "caption": "Aktivitas sektor jasa keuangan dan korporasi di kawasan pusat bisnis Jakarta."
+        },
+        {
+          "type": "heading",
+          "id": "fokus-pengawasan",
+          "text": "Fokus Pengawasan Manajemen Risiko"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dewan komisaris yang baru diharapkan mampu menjaga keseimbangan antara pertumbuhan portofolio kredit dan prinsip kehati-hatian, khususnya dalam menghadapi dinamika suku bunga serta ketahanan likuiditas."
+        },
+        {
+          "type": "quote",
+          "text": "Penguatan fungsi pengawasan menjadi fondasi utama agar ekspansi bisnis tetap berkelanjutan dan menjaga kepercayaan nasabah maupun investor.",
+          "source": "Manajemen Bank Mandiri dalam keterangan resmi"
+        },
+        {
+          "type": "heading",
+          "id": "target-ekspansi",
+          "text": "Arah Ekspansi Kredit & Digitalisasi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Selain memperkuat segmen korporasi, perseroan juga mempercepat pengembangan ekosistem layanan perbankan digital guna menjangkau nasabah ritel serta pelaku UMKM di berbagai daerah."
+        },
+        {
+          "type": "video_embed",
+          "title": "Sorotan 20Detik: Peta Pertumbuhan Sektor Perbankan Nasional",
+          "duration": "02:34",
+          "thumbnail": "/images/news-live.svg"
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-201",
+          "author": "Hendra Wijaya",
+          "avatarInitials": "HW",
+          "timeAgo": "1 jam lalu",
+          "content": "Tata kelola risiko yang kuat memang penting apalagi di tengah ekspansi layanan digital.",
+          "likes": 41,
+          "replies": 5
+        },
+        {
+          "id": "c-202",
+          "author": "Dewi Lestari",
+          "avatarInitials": "DL",
+          "timeAgo": "2 jam lalu",
+          "content": "Semoga inovasi aplikasi perbankannya semakin stabil dan ramah bagi pelaku UMKM.",
+          "likes": 19,
+          "replies": 2
+        }
+      ]
+    },
+    {
+      "id": "art-3",
+      "slug": "hiiii-ada-buaya-besar-muncul-di-tengah-sawah-bantargebang-bekasi",
+      "title": "Hiiii... Ada Buaya Besar Muncul di Tengah Sawah Bantargebang Bekasi",
+      "summary": "Warga Bantargebang Bekasi sempat dikejutkan kemunculan seekor buaya berukuran besar di area sawah berlumpur sebelum tim Damkar tiba melakukan evakuasi.",
+      "channel": "detikNews",
+      "category": "Jabodetabek",
+      "publishedAt": "Kamis, 11 Des 2026 00:45 WIB",
+      "relativeTime": "32 Menit yang lalu",
+      "author": "M. Ridwan",
+      "editorInitials": "(rid/isa)",
+      "image": "/images/news-crocodile.svg",
+      "imageCaption": "Lokasi persawahan tempat ditemukannya buaya besar di Bantargebang.",
+      "isFeatured": true,
+      "isPopular": true,
+      "popularRank": 3,
+      "mediaType": "article",
+      "likesCount": 980,
+      "commentsCount": 63,
+      "tags": ["Bekasi", "Bantargebang", "Buaya", "Peristiwa"],
+      "relatedSlugs": [
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi",
+        "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+      ],
+      "tableOfContents": [
+        { "id": "awal-penemuan", "label": "Awal Mula Warga Melihat Buaya" },
+        { "id": "imbauan-petugas", "label": "Imbauan Petugas untuk Warga" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Suasana tenang di area persawahan Bantargebang, Kota Bekasi, mendadak ramai setelah warga mendapati seekor buaya besar bersembunyi di antara rumpun padi."
+        },
+        {
+          "type": "heading",
+          "id": "awal-penemuan",
+          "text": "Awal Mula Warga Melihat Buaya"
+        },
+        {
+          "type": "paragraph",
+          "text": "Menurut saksi mata, permukaan air sawah sempat bergolak tidak biasa sebelum akhirnya bagian punggung buaya terlihat jelas."
+        },
+        {
+          "type": "heading",
+          "id": "imbauan-petugas",
+          "text": "Imbauan Petugas untuk Warga"
+        },
+        {
+          "type": "paragraph",
+          "text": "Petugas meminta warga tidak mendekati area tanggul sungai saat debit air meningkat guna menghindari potensi kontak dengan satwa liar."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-301",
+          "author": "Ahmad Fauzi",
+          "avatarInitials": "AF",
+          "timeAgo": "40 menit lalu",
+          "content": "Sering terjadi kalau debit sungai meluap setelah hujan deras semalaman.",
+          "likes": 12,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "art-4",
+      "slug": "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas",
+      "title": "Kapolri Pantau Arus Nataru di Bekasi, Cek Teknologi Terbaru Korlantas Layani Masyarakat",
+      "summary": "Kapolri meninjau langsung pos pengamanan terpadu dan memantau kesiapan sistem pemantauan lalu lintas berbasis kamera pintar milik Korlantas Polri.",
+      "channel": "detikNews",
+      "category": "Nasional",
+      "publishedAt": "Kamis, 11 Des 2026 00:10 WIB",
+      "relativeTime": "1 Jam yang lalu",
+      "author": "Dicky Kurniawan",
+      "editorInitials": "(dk/amw)",
+      "image": "/images/news-traffic.svg",
+      "imageCaption": "Pemantauan arus lalu lintas di pos terpadu menjelang libur Natal dan Tahun Baru.",
+      "isFeatured": true,
+      "isPopular": true,
+      "popularRank": 4,
+      "isEditorChoice": true,
+      "mediaType": "article",
+      "likesCount": 865,
+      "commentsCount": 47,
+      "tags": ["Kapolri", "Korlantas", "Arus Nataru", "Bekasi", "Lalu Lintas"],
+      "relatedSlugs": [
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi",
+        "warga-laporkan-genangan-di-ruas-jalan-arteri-bekasi"
+      ],
+      "tableOfContents": [
+        { "id": "tinjauan-posko", "label": "Tinjauan Pos Pengamanan Terpadu" },
+        { "id": "teknologi-pantau", "label": "Integrasi Teknologi Pantau Lalu Lintas" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Kepala Kepolisian Negara Republik Indonesia melakukan peninjauan kesiapan pengamanan arus Natal dan Tahun Baru di wilayah penyangga Jakarta."
+        },
+        {
+          "type": "heading",
+          "id": "tinjauan-posko",
+          "text": "Tinjauan Pos Pengamanan Terpadu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dalam peninjauan tersebut, petugas gabungan menyiapkan skema rekayasa lalu lintas situasional mulai dari contraflow hingga pengalihan arus di titik rawan kepadatan."
+        },
+        {
+          "type": "heading",
+          "id": "teknologi-pantau",
+          "text": "Integrasi Teknologi Pantau Lalu Lintas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Korlantas turut memamerkan dashboard pemantauan real-time yang menghitung volume kendaraan secara otomatis untuk mempercepat pengambilan keputusan di lapangan."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-5",
+      "slug": "catatan-kemenangan-tertinggi-di-liga-champions",
+      "title": "Catatan Kemenangan Tertinggi di Liga Champions Pekan Ini Jadi Sorotan Eropa",
+      "summary": "Sejumlah klub raksasa Eropa menorehkan rekor kemenangan beruntun dan memastikan langkah mulus menuju fase gugur Liga Champions musim ini.",
+      "channel": "detikSport",
+      "category": "Sepakbola",
+      "publishedAt": "Rabu, 10 Des 2026 23:30 WIB",
+      "relativeTime": "2 Jam yang lalu",
+      "author": "Rizky Aditya",
+      "editorInitials": "(ra/nds)",
+      "image": "/images/news-sport.svg",
+      "imageCaption": "Selebrasi pemain usai memastikan kemenangan penting di Liga Champions.",
+      "isFeatured": true,
+      "isPopular": true,
+      "popularRank": 5,
+      "mediaType": "article",
+      "likesCount": 1190,
+      "commentsCount": 76,
+      "tags": ["Liga Champions", "Sepakbola", "Rekor", "Eropa"],
+      "relatedSlugs": [
+        "bank-mandiri-segarkan-komisaris-pertebal-pengawasan",
+        "strategi-digital-perbankan-dorong-transaksi-ritel"
+      ],
+      "tableOfContents": [
+        { "id": "rekor-kemenangan", "label": "Rekor Kemenangan di Fase Grup" },
+        { "id": "langkah-fase-gugur", "label": "Peta Persaingan Fase 16 Besar" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Persaingan kompetisi antarklub paling bergengsi di Eropa kembali menghadirkan rekor impresif setelah sejumlah pemain mencatatkan torehan kemenangan tertinggi."
+        },
+        {
+          "type": "heading",
+          "id": "rekor-kemenangan",
+          "text": "Rekor Kemenangan di Fase Grup"
+        },
+        {
+          "type": "paragraph",
+          "text": "Konsistensi lini depan serta organisasi pertahanan yang solid membuat tim unggulan mampu memetik poin penuh di laga tandang maupun kandang."
+        },
+        {
+          "type": "heading",
+          "id": "langkah-fase-gugur",
+          "text": "Peta Persaingan Fase 16 Besar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hasil positif tersebut mengantarkan para kontestan mengunci tiket babak 16 besar lebih awal sekaligus menjaga momentum di liga domestik."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-6",
+      "slug": "strategi-digital-perbankan-dorong-transaksi-ritel",
+      "title": "Strategi Digital Perbankan Dorong Lonjakan Transaksi Ritel Nasional",
+      "summary": "Transformasi layanan mobile banking dan QRIS terus mempercepat pertumbuhan transaksi nontunai di berbagai segmen masyarakat Indonesia.",
+      "channel": "detikFinance",
+      "category": "Keuangan",
+      "publishedAt": "Rabu, 10 Des 2026 22:15 WIB",
+      "relativeTime": "3 Jam yang lalu",
+      "author": "Nadia Putri",
+      "editorInitials": "(np/isa)",
+      "image": "/images/news-mandiri.svg",
+      "imageCaption": "Layanan perbankan digital mempermudah transaksi harian nasabah.",
+      "isFeatured": true,
+      "mediaType": "article",
+      "likesCount": 540,
+      "commentsCount": 28,
+      "tags": ["Perbankan", "Digital Banking", "QRIS", "Finansial"],
+      "relatedSlugs": [
+        "bank-mandiri-segarkan-komisaris-pertebal-pengawasan",
+        "perkembangan-ekosistem-ai-dan-cloud-indonesia"
+      ],
+      "tableOfContents": [
+        { "id": "pertumbuhan-transaksi", "label": "Pertumbuhan Transaksi Nontunai" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Adopsi layanan perbankan digital menunjukkan tren peningkatan signifikan sepanjang tahun, didorong kemudahan pembukaan rekening daring serta pembayaran instan."
+        },
+        {
+          "type": "heading",
+          "id": "pertumbuhan-transaksi",
+          "text": "Pertumbuhan Transaksi Nontunai"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pelaku industri keuangan terus berinvestasi pada keandalan infrastruktur server dan keamanan siber untuk menjaga kenyamanan pengguna."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-7",
+      "slug": "perkembangan-ekosistem-ai-dan-cloud-indonesia",
+      "title": "Perkembangan Ekosistem AI dan Cloud di Indonesia Makin Kompetitif",
+      "summary": "Perusahaan rintisan teknologi lokal mulai memfokuskan solusi kecerdasan buatan untuk efisiensi sektor logistik, kesehatan, dan media.",
+      "channel": "detikInet",
+      "category": "Teknologi",
+      "publishedAt": "Rabu, 10 Des 2026 21:00 WIB",
+      "relativeTime": "4 Jam yang lalu",
+      "author": "Farhan Nugroho",
+      "editorInitials": "(fn/yud)",
+      "image": "/images/news-tech.svg",
+      "imageCaption": "Ilustrasi pengembangan infrastruktur AI dan komputasi awan.",
+      "isEditorChoice": true,
+      "mediaType": "article",
+      "likesCount": 612,
+      "commentsCount": 31,
+      "tags": ["AI", "Cloud Computing", "Startup", "Teknologi"],
+      "relatedSlugs": [
+        "strategi-digital-perbankan-dorong-transaksi-ritel",
+        "bank-mandiri-segarkan-komisaris-pertebal-pengawasan"
+      ],
+      "tableOfContents": [
+        { "id": "adopsi-industri", "label": "Adopsi AI di Sektor Industri" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Pemanfaatan teknologi kecerdasan buatan dan komputasi awan di Tanah Air berkembang pesat seiring bertambahnya talenta digital dan dukungan infrastruktur data center."
+        },
+        {
+          "type": "heading",
+          "id": "adopsi-industri",
+          "text": "Adopsi AI di Sektor Industri"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejumlah perusahaan memanfaatkan automasi berbasis AI untuk mempercepat analisis data pelanggan dan meningkatkan kualitas layanan."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-8",
+      "slug": "video-situasi-evakuasi-buaya-di-bantargebang",
+      "title": "VIDEO: Detik-detik Tim Damkar Amankan Buaya Sepanjang 3 Meter di Bekasi",
+      "summary": "Rekaman proses evakuasi buaya di tengah sawah Bantargebang yang melibatkan delapan personel tim rescue.",
+      "channel": "20Detik",
+      "category": "Video",
+      "publishedAt": "Kamis, 11 Des 2026 01:00 WIB",
+      "relativeTime": "15 Menit yang lalu",
+      "author": "Tim 20Detik",
+      "editorInitials": "(20d)",
+      "image": "/images/news-crocodile.svg",
+      "imageCaption": "Cuplikan video proses evakuasi buaya oleh tim Damkar Kota Bekasi.",
+      "mediaType": "video",
+      "duration": "02:18",
+      "likesCount": 730,
+      "commentsCount": 44,
+      "tags": ["20Detik", "Video", "Damkar", "Bekasi"],
+      "relatedSlugs": [
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi",
+        "video-pantauan-udara-arus-lalu-lintas-tol-cikampek"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "video_embed",
+          "title": "Detik-detik Tim Damkar Amankan Buaya Sepanjang 3 Meter",
+          "duration": "02:18",
+          "thumbnail": "/images/news-crocodile.svg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Simak rekaman proses evakuasi satwa liar di kawasan Bantargebang yang berlangsung dramatis selama dua jam."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-9",
+      "slug": "video-pantauan-udara-arus-lalu-lintas-tol-cikampek",
+      "title": "VIDEO: Pantauan Udara Arus Lalu Lintas Tol Jakarta-Cikampek Menjelang Libur Akhir Tahun",
+      "summary": "Kepadatan kendaraan mulai terlihat di beberapa gerbang tol utama arah timur sejak malam hari.",
+      "channel": "20Detik",
+      "category": "Video",
+      "publishedAt": "Rabu, 10 Des 2026 22:45 WIB",
+      "relativeTime": "3 Jam yang lalu",
+      "author": "Tim 20Detik",
+      "editorInitials": "(20d)",
+      "image": "/images/news-traffic.svg",
+      "imageCaption": "Pantauan arus kendaraan di ruas Tol Jakarta-Cikampek.",
+      "mediaType": "video",
+      "duration": "01:52",
+      "likesCount": 410,
+      "commentsCount": 19,
+      "tags": ["20Detik", "Tol Cikampek", "Lalu Lintas"],
+      "relatedSlugs": [
+        "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "video_embed",
+          "title": "Pantauan Udara Arus Lalu Lintas Tol Jakarta-Cikampek",
+          "duration": "01:52",
+          "thumbnail": "/images/news-traffic.svg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Petugas terus memantau pergerakan kendaraan dari ruang kendali terpadu untuk mengantisipasi titik kemacetan."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-10",
+      "slug": "video-sorotan-ekonomi-dan-ekspansi-bank-bumn",
+      "title": "VIDEO: Mengukur Kinerja dan Pengawasan Ekspansi Perbankan Nasional",
+      "summary": "Pengamat ekonomi menilai penyegaran struktur pengawasan korporasi berdampak positif terhadap kepercayaan pasar.",
+      "channel": "20Detik",
+      "category": "Video",
+      "publishedAt": "Rabu, 10 Des 2026 20:20 WIB",
+      "relativeTime": "5 Jam yang lalu",
+      "author": "Tim 20Detik",
+      "editorInitials": "(20d)",
+      "image": "/images/news-mandiri.svg",
+      "imageCaption": "Laporan khusus sektor perbankan di 20Detik.",
+      "mediaType": "video",
+      "duration": "03:05",
+      "likesCount": 325,
+      "commentsCount": 14,
+      "tags": ["20Detik", "Bank Mandiri", "Ekonomi"],
+      "relatedSlugs": [
+        "bank-mandiri-segarkan-komisaris-pertebal-pengawasan"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "video_embed",
+          "title": "Mengukur Kinerja dan Pengawasan Ekspansi Perbankan Nasional",
+          "duration": "03:05",
+          "thumbnail": "/images/news-mandiri.svg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Sektor keuangan menjaga rasio kecukupan modal di tengah pertumbuhan kredit produktif."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-11",
+      "slug": "foto-potret-kesiapsiagaan-petugas-pos-terpadu-nataru",
+      "title": "FOTO: Potret Kesiapsiagaan Petugas Gabungan di Pos Terpadu Pengamanan Akhir Tahun",
+      "summary": "Galeri foto aktivitas petugas kepolisian, dinas perhubungan, dan tim medis di sejumlah pos pengamanan.",
+      "channel": "detikNews",
+      "category": "Foto",
+      "publishedAt": "Rabu, 10 Des 2026 19:30 WIB",
+      "relativeTime": "6 Jam yang lalu",
+      "author": "Fotografer detikcom",
+      "editorInitials": "(ft/isa)",
+      "image": "/images/news-hero.svg",
+      "imageCaption": "Petugas gabungan bersiaga di pos pelayanan terpadu.",
+      "mediaType": "photo",
+      "photoCount": 6,
+      "likesCount": 290,
+      "commentsCount": 11,
+      "tags": ["Foto", "Nataru", "Pelayanan Publik"],
+      "relatedSlugs": [
+        "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Rangkaian dokumentasi foto kesiapan personel pengamanan di jalur strategis dan terminal utama."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-12",
+      "slug": "foto-wajah-baru-kawasan-pusat-bisnis-jakarta",
+      "title": "FOTO: Wajah Baru Kawasan Pusat Bisnis Jakarta dengan Koridor Ramah Pejalan Kaki",
+      "summary": "Penataan trotoar dan ruang terbuka hijau mempercantik kawasan perkantoran ibu kota.",
+      "channel": "detikFinance",
+      "category": "Foto",
+      "publishedAt": "Rabu, 10 Des 2026 18:10 WIB",
+      "relativeTime": "7 Jam yang lalu",
+      "author": "Fotografer detikcom",
+      "editorInitials": "(ft/amw)",
+      "image": "/images/news-city.svg",
+      "imageCaption": "Koridor pejalan kaki di kawasan pusat bisnis Jakarta.",
+      "mediaType": "photo",
+      "photoCount": 8,
+      "likesCount": 415,
+      "commentsCount": 22,
+      "tags": ["Foto", "Jakarta", "Tata Kota"],
+      "relatedSlugs": [
+        "bank-mandiri-segarkan-komisaris-pertebal-pengawasan"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Kawasan perkantoran kini dilengkapi jalur pedestrian lebar dan fasilitas transportasi terintegrasi."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-13",
+      "slug": "foto-aksi-penyelamatan-satwa-oleh-tim-rescue",
+      "title": "FOTO: Aksi Penyelamatan Satwa Liar di Kawasan Permukiman oleh Tim Rescue",
+      "summary": "Proses penanganan laporan satwa liar yang masuk ke area permukiman dan persawahan warga.",
+      "channel": "detikNews",
+      "category": "Foto",
+      "publishedAt": "Rabu, 10 Des 2026 17:00 WIB",
+      "relativeTime": "8 Jam yang lalu",
+      "author": "Fotografer detikcom",
+      "editorInitials": "(ft/prk)",
+      "image": "/images/news-crocodile.svg",
+      "imageCaption": "Dokumentasi lapangan tim rescue saat mengamankan satwa liar.",
+      "mediaType": "photo",
+      "photoCount": 5,
+      "likesCount": 360,
+      "commentsCount": 16,
+      "tags": ["Foto", "Damkar", "Evakuasi"],
+      "relatedSlugs": [
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Tim rescue menggunakan perlengkapan keselamatan lengkap untuk memastikan proses evakuasi berjalan aman."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-14",
+      "slug": "infografis-peta-titik-rawan-kepadatan-libur-akhir-tahun",
+      "title": "INFOGRAFIS: Peta Titik Rawan Kepadatan dan Jalur Alternatif Libur Akhir Tahun",
+      "summary": "Panduan visual titik simpul kepadatan kendaraan di jalur arteri dan jalan tol utama Pulau Jawa.",
+      "channel": "detikNews",
+      "category": "Infografis",
+      "publishedAt": "Rabu, 10 Des 2026 16:00 WIB",
+      "relativeTime": "9 Jam yang lalu",
+      "author": "Tim Grafis detikcom",
+      "editorInitials": "(inf/isa)",
+      "image": "/images/news-infographic.svg",
+      "imageCaption": "Infografis peta jalur mudik dan wisata akhir tahun.",
+      "mediaType": "infographic",
+      "likesCount": 680,
+      "commentsCount": 35,
+      "tags": ["Infografis", "Nataru", "Jalur Alternatif"],
+      "relatedSlugs": [
+        "kapolri-pantau-arus-nataru-di-bekasi-cek-teknologi-korlantas"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Pemudik diimbau memantau rekayasa lalu lintas serta kondisi cuaca sebelum memulai perjalanan jarak jauh."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-15",
+      "slug": "detikx-menelusuri-habitat-satwa-di-perbatasan-kota",
+      "title": "detikX: Menelusuri Perubahan Habitat Satwa Liar di Wilayah Perbatasan Kota",
+      "summary": "Laporan mendalam mengenai penyempitan ruang hidup satwa dan interaksi dengan kawasan permukiman urban.",
+      "channel": "detikX",
+      "category": "Laporan Khusus",
+      "publishedAt": "Rabu, 10 Des 2026 14:30 WIB",
+      "relativeTime": "11 Jam yang lalu",
+      "author": "Tim detikX",
+      "editorInitials": "(dx/amw)",
+      "image": "/images/news-crocodile.svg",
+      "imageCaption": "Laporan mendalam detikX mengenai ekologi sungai perkotaan.",
+      "mediaType": "article",
+      "likesCount": 510,
+      "commentsCount": 29,
+      "tags": ["detikX", "Lingkungan", "Ekologi"],
+      "relatedSlugs": [
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi"
+      ],
+      "tableOfContents": [
+        { "id": "perubahan-tata-ruang", "label": "Perubahan Tata Ruang Wilayah" }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Kemunculan satwa liar di dekat kawasan padat penduduk kerap berkaitan erat dengan perubahan ekosistem daerah aliran sungai."
+        },
+        {
+          "type": "heading",
+          "id": "perubahan-tata-ruang",
+          "text": "Perubahan Tata Ruang Wilayah"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para peneliti ekologi mendorong pemetaan zona penyangga sungai agar keselamatan warga dan kelestarian satwa tetap terjaga."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-16",
+      "slug": "cek-fakta-pesan-berantai-banjir-bandang-jabodetabek",
+      "title": "[SALAH] Video Banjir Bandang Diklaim Terjadi di Pusat Kota Jakarta Pekan Ini",
+      "summary": "Penelusuran fakta memastikan video yang beredar di media sosial merupakan rekaman lama dari peristiwa di daerah lain.",
+      "channel": "detikNews",
+      "category": "Hoax or Not",
+      "publishedAt": "Rabu, 10 Des 2026 13:00 WIB",
+      "relativeTime": "12 Jam yang lalu",
+      "author": "Tim Cek Fakta",
+      "editorInitials": "(cf/isa)",
+      "image": "/images/news-factcheck.svg",
+      "imageCaption": "Verifikasi konten viral yang beredar di media sosial.",
+      "mediaType": "article",
+      "likesCount": 430,
+      "commentsCount": 18,
+      "tags": ["Hoax or Not", "Cek Fakta", "Literasi Digital"],
+      "relatedSlugs": [
+        "cek-fakta-bantuan-tunai-mengatasnamakan-kementerian"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Tim Cek Fakta menelusuri keaslian rekaman video yang ramai dibagikan ulang di sejumlah grup percakapan dan mendapati konteks lokasi yang keliru."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-17",
+      "slug": "cek-fakta-bantuan-tunai-mengatasnamakan-kementerian",
+      "title": "[HOAKS] Tautan Pendaftaran Bantuan Sosial Mengatasnamakan Kementerian",
+      "summary": "Masyarakat diimbau tidak mengisi data pribadi pada tautan tidak resmi yang menjanjikan pencairan dana instan.",
+      "channel": "detikNews",
+      "category": "Hoax or Not",
+      "publishedAt": "Rabu, 10 Des 2026 12:15 WIB",
+      "relativeTime": "13 Jam yang lalu",
+      "author": "Tim Cek Fakta",
+      "editorInitials": "(cf/isa)",
+      "image": "/images/news-tech.svg",
+      "imageCaption": "Waspada tautan phishing mengatasnamakan instansi resmi.",
+      "mediaType": "article",
+      "likesCount": 395,
+      "commentsCount": 21,
+      "tags": ["Hoax or Not", "Keamanan Siber", "Phishing"],
+      "relatedSlugs": [
+        "cek-fakta-pesan-berantai-banjir-bandang-jabodetabek"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Kementerian terkait menegaskan tidak pernah membuka pendaftaran bantuan sosial melalui formulir pesan singkat maupun domain tidak resmi."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-18",
+      "slug": "warga-laporkan-genangan-di-ruas-jalan-arteri-bekasi",
+      "title": "Warga Laporkan Genangan di Ruas Jalan Arteri Usai Hujan Deras",
+      "summary": "Pengendara diimbau mengurangi kecepatan saat melintasi lajur kiri di sejumlah titik jalan arteri akibat genangan air.",
+      "channel": "detikNews",
+      "category": "Pasang Mata",
+      "publishedAt": "Rabu, 10 Des 2026 11:40 WIB",
+      "relativeTime": "14 Jam yang lalu",
+      "author": "Kontributor PasangMata",
+      "editorInitials": "(pm/isa)",
+      "image": "/images/news-traffic.svg",
+      "imageCaption": "Laporan warga mengenai kondisi genangan di jalan arteri.",
+      "mediaType": "article",
+      "likesCount": 215,
+      "commentsCount": 12,
+      "tags": ["Pasang Mata", "Cuaca", "Bekasi"],
+      "relatedSlugs": [
+        "keluhan-penerangan-jalan-umum-di-jalur-komuter"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Hujan berintensitas tinggi sempat menimbulkan genangan setinggi mata kaki di beberapa ruas jalan utama sebelum berangsur surut."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-19",
+      "slug": "keluhan-penerangan-jalan-umum-di-jalur-komuter",
+      "title": "Minimnya Penerangan Jalan Umum di Jalur Komuter Perlu Segera Ditangani",
+      "summary": "Pembaca menyampaikan aspirasi perbaikan lampu jalan yang padam di akses menuju stasiun kereta komuter.",
+      "channel": "detikNews",
+      "category": "Suara Pembaca",
+      "publishedAt": "Rabu, 10 Des 2026 10:20 WIB",
+      "relativeTime": "15 Jam yang lalu",
+      "author": "Redaksi Suara Pembaca",
+      "editorInitials": "(sp)",
+      "image": "/images/news-city.svg",
+      "imageCaption": "Akses jalur pejalan kaki menuju stasiun komuter pada malam hari.",
+      "mediaType": "article",
+      "likesCount": 180,
+      "commentsCount": 9,
+      "tags": ["Suara Pembaca", "Fasilitas Umum", "Komuter"],
+      "relatedSlugs": [
+        "apresiasi-layanan-cepat-petugas-pemadam-kebakaran"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Jakarta - Penerangan jalan yang memadai sangat dibutuhkan pengguna transportasi umum yang melintas pada jam pulang kerja."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "art-20",
+      "slug": "apresiasi-layanan-cepat-petugas-pemadam-kebakaran",
+      "title": "Apresiasi Respons Cepat Petugas Damkar Tangani Laporan Warga",
+      "summary": "Warga menyampaikan terima kasih atas kesigapan tim penyelamatan menangani laporan darurat di lingkungan perumahan.",
+      "channel": "detikNews",
+      "category": "Suara Pembaca",
+      "publishedAt": "Rabu, 10 Des 2026 09:00 WIB",
+      "relativeTime": "16 Jam yang lalu",
+      "author": "Redaksi Suara Pembaca",
+      "editorInitials": "(sp)",
+      "image": "/images/news-hero.svg",
+      "imageCaption": "Pelayanan cepat petugas penyelamatan di lapangan.",
+      "mediaType": "article",
+      "likesCount": 265,
+      "commentsCount": 15,
+      "tags": ["Suara Pembaca", "Damkar", "Pelayanan Publik"],
+      "relatedSlugs": [
+        "damkar-butuh-waktu-2-jam-evakuasi-buaya-bekasi"
+      ],
+      "tableOfContents": [],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bekasi - Kehadiran petugas dalam hitungan menit setelah laporan diterima sangat membantu menjaga keamanan warga sekitar."
+        }
+      ],
+      "comments": []
+    }
+  ]
+}
+
