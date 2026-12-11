@@ -1,14 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { NewsArticle } from "@/types/news";
+import type { ArticleCardItem } from "@/types/news";
 
 interface NewsCardProps {
-  article: NewsArticle;
+  article: ArticleCardItem;
   variant?: "horizontal" | "compact" | "grid" | "numbered" | "sidebar";
   rank?: number;
+  eagerImage?: boolean;
 }
 
-function MediaBadge({ article }: { article: NewsArticle }) {
+function MediaBadge({ article }: { article: ArticleCardItem }) {
   if (article.mediaType === "video" && article.duration) {
     return (
       <span className="absolute right-2 bottom-2 inline-flex items-center gap-1 rounded bg-black/75 px-1.5 py-0.5 text-[11px] font-semibold text-white">
@@ -32,14 +33,16 @@ export function NewsCard({
   article,
   variant = "horizontal",
   rank,
+  eagerImage = false,
 }: NewsCardProps) {
   const href = `/news/${article.slug}`;
+  const loading = eagerImage ? "eager" : "lazy";
 
   if (variant === "numbered") {
     return (
       <article className="group border-b border-border-subtle py-3 last:border-b-0">
         <Link href={href} className="flex items-start gap-3">
-          <span className="min-w-6 text-md-ui font-bold text-text-muted transition-colors group-hover:text-detik-orange">
+          <span className="min-w-6 text-md-ui font-bold text-fg-muted transition-colors group-hover:text-detik-orange">
             #{rank ?? article.popularRank ?? 1}
           </span>
           <div className="min-w-0 flex-1">
@@ -67,6 +70,8 @@ export function NewsCard({
               src={article.image}
               alt={article.title}
               fill
+              loading={loading}
+              sizes="(max-width: 768px) 180px, 200px"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <MediaBadge article={article} />
@@ -89,6 +94,8 @@ export function NewsCard({
               src={article.image}
               alt={article.title}
               fill
+              loading={loading}
+              sizes="(max-width: 640px) 100vw, 220px"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <MediaBadge article={article} />
@@ -116,6 +123,8 @@ export function NewsCard({
               src={article.image}
               alt={article.title}
               fill
+              loading={loading}
+              sizes="96px"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
           </div>
@@ -143,6 +152,8 @@ export function NewsCard({
             src={article.image}
             alt={article.title}
             fill
+            loading={loading}
+            sizes="(max-width: 640px) 112px, 220px"
             className="object-cover transition-transform duration-300 group-hover:scale-105"
           />
           <MediaBadge article={article} />
@@ -165,4 +176,3 @@ export function NewsCard({
     </article>
   );
 }
-

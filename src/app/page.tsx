@@ -12,47 +12,51 @@ import { StoryCarousel } from "@/components/news/StoryCarousel";
 import { BackToTop } from "@/components/ui/BackToTop";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import {
-  getArticlesByMediaType,
-  getFeaturedStripArticles,
-  getFeedArticles,
+  getCardItemsByMediaType,
+  getFeaturedStripCardItems,
+  getFeedCardItems,
   getHeadlineArticle,
   getNewsDataset,
-  getRelatedArticles,
+  getRelatedCardItems,
+  normalizeQueryParam,
+  toArticleCardItem,
 } from "@/lib/news";
 
 interface HomePageProps {
   searchParams: Promise<{
-    kanal?: string;
-    tag?: string;
-    q?: string;
+    kanal?: string | string[];
+    tag?: string | string[];
+    q?: string | string[];
   }>;
 }
 
 async function IndexContent({ searchParams }: HomePageProps) {
   const params = await searchParams;
-  const kanal = params.kanal;
-  const tag = params.tag;
-  const query = params.q;
+  const kanal = normalizeQueryParam(params.kanal);
+  const tag = normalizeQueryParam(params.tag);
+  const query = normalizeQueryParam(params.q);
   const hasFilter = Boolean(kanal || tag || query);
 
   const dataset = getNewsDataset();
-  const headline = getHeadlineArticle();
-  const headlineRelated = getRelatedArticles(headline, 2);
-  const featuredStrip = getFeaturedStripArticles(5);
-  const feedArticles = getFeedArticles({ channel: kanal, tag, query });
-  const videoArticles = getArticlesByMediaType("video", 3);
-  const photoArticles = getArticlesByMediaType("photo", 3);
-  const infographic = getArticlesByMediaType("infographic", 1)[0];
-  const detikxArticle = dataset.articles.find(
+  const headlineFull = getHeadlineArticle();
+  const headline = toArticleCardItem(headlineFull);
+  const headlineRelated = getRelatedCardItems(headlineFull, 2);
+  const featuredStrip = getFeaturedStripCardItems(5);
+  const feedArticles = getFeedCardItems({ channel: kanal, tag, query });
+  const videoArticles = getCardItemsByMediaType("video", 3);
+  const photoArticles = getCardItemsByMediaType("photo", 3);
+  const infographic = getCardItemsByMediaType("infographic", 1)[0];
+  const detikxRaw = dataset.articles.find(
     (item) => item.channel === "detikX",
   );
+  const detikxArticle = detikxRaw ? toArticleCardItem(detikxRaw) : undefined;
 
   return (
     <main className="mx-auto w-full max-w-main flex-1 px-4 pt-4 pb-8 xl:px-0">
       {/* Active Filter Banner */}
       {hasFilter ? (
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-card border border-detik-blue/30 bg-detik-sky px-4 py-3 text-sm-ui text-detik-blue dark:bg-bg-subtle dark:text-detik-sky">
-          <p className="font-medium">
+          <h1 className="font-medium">
             Menampilkan berita
             {kanal ? (
               <>
@@ -73,7 +77,7 @@ async function IndexContent({ searchParams }: HomePageProps) {
               </>
             ) : null}{" "}
             ({feedArticles.length} artikel)
-          </p>
+          </h1>
           <Link
             href="/"
             className="rounded-pill bg-detik-blue px-3.5 py-1 text-2xs font-semibold text-white transition-opacity hover:opacity-90"
@@ -88,7 +92,12 @@ async function IndexContent({ searchParams }: HomePageProps) {
         <section aria-label="Berita Utama" className="mb-6">
           <div className="grid grid-flow-col auto-cols-[180px] gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid-flow-row md:auto-cols-auto md:grid-cols-5 md:overflow-visible md:pb-0">
             {featuredStrip.map((article) => (
-              <NewsCard key={article.id} article={article} variant="compact" />
+              <NewsCard
+                key={article.id}
+                article={article}
+                variant="compact"
+                eagerImage
+              />
             ))}
           </div>
         </section>
@@ -169,6 +178,7 @@ async function IndexContent({ searchParams }: HomePageProps) {
                         src={spotlight.image}
                         alt={spotlight.title}
                         fill
+                        sizes="(max-width: 640px) 100vw, 338px"
                         className="object-cover"
                       />
                       <span className="absolute top-2.5 left-2.5 rounded bg-detik-blue px-2 py-0.5 text-[10px] font-bold uppercase text-white">

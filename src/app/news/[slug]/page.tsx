@@ -20,8 +20,10 @@ import { TagList } from "@/components/ui/TagList";
 import {
   getAllArticles,
   getArticleBySlug,
-  getOtherArticles,
-  getRelatedArticles,
+  getOtherCardItems,
+  getRelatedCardItems,
+  isSafeSlug,
+  toSafeMediaSrc,
 } from "@/lib/news";
 import type { ArticleBlock } from "@/types/news";
 
@@ -75,7 +77,7 @@ function renderContentBlock(block: ArticleBlock, index: number) {
             Baca Juga
           </span>
           <Link
-            href={`/news/${block.slug}`}
+            href={isSafeSlug(block.slug) ? `/news/${block.slug}` : "/"}
             className="mt-1 block font-sans text-sm-ui font-bold text-detik-blue transition-colors hover:text-detik-orange dark:text-detik-sky"
           >
             {block.title}
@@ -104,7 +106,13 @@ function renderContentBlock(block: ArticleBlock, index: number) {
       return (
         <figure key={`image-${index}`} className="my-6">
           <div className="relative aspect-video w-full overflow-hidden rounded-card bg-bg-muted">
-            <Image src={block.src} alt={block.alt} fill className="object-cover" />
+            <Image
+              src={toSafeMediaSrc(block.src)}
+              alt={block.alt}
+              fill
+              sizes="(max-width: 640px) 100vw, 518px"
+              className="object-cover"
+            />
           </div>
           <figcaption className="mt-2 font-sans text-2xs text-fg-muted">
             {block.caption}
@@ -120,7 +128,7 @@ function renderContentBlock(block: ArticleBlock, index: number) {
         >
           <VideoPlayer
             title={block.title}
-            thumbnail={block.thumbnail}
+            thumbnail={toSafeMediaSrc(block.thumbnail)}
             duration={block.duration}
           />
           <figcaption className="bg-night-black px-3.5 py-2.5 font-sans text-2xs font-semibold text-white/90">
@@ -150,8 +158,8 @@ async function NewsDetailContent({ params }: NewsDetailPageProps) {
     notFound();
   }
 
-  const relatedArticles = getRelatedArticles(article, 6);
-  const otherArticles = getOtherArticles(article.slug, 6);
+  const relatedArticles = getRelatedCardItems(article, 6);
+  const otherArticles = getOtherCardItems(article.slug, 6);
 
   return (
     <main className="mx-auto w-full max-w-main flex-1 px-4 pt-4 pb-8 xl:px-0">
@@ -208,10 +216,12 @@ async function NewsDetailContent({ params }: NewsDetailPageProps) {
               <figure className="mt-5">
                 <div className="relative aspect-video w-full overflow-hidden rounded-card bg-bg-muted">
                   <Image
-                    src={article.image}
+                    src={toSafeMediaSrc(article.image)}
                     alt={article.title}
                     fill
                     priority
+                    loading="eager"
+                    sizes="(max-width: 1024px) 100vw, 694px"
                     className="object-cover"
                   />
                 </div>

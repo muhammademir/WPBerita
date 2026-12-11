@@ -83,6 +83,7 @@ export function VideoPlayer({
         alt={title}
         fill
         loading="eager"
+        sizes={compact ? "334px" : "(max-width: 640px) 100vw, 518px"}
         className={`object-cover transition-transform duration-700 ${
           isPlaying ? "scale-105 opacity-95" : "scale-100 opacity-85"
         }`}

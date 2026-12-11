@@ -85,6 +85,22 @@ export interface NewsArticle {
   comments: ArticleComment[];
 }
 
+export type ArticleCardItem = Pick<
+  NewsArticle,
+  | "id"
+  | "slug"
+  | "title"
+  | "summary"
+  | "channel"
+  | "category"
+  | "relativeTime"
+  | "image"
+  | "mediaType"
+  | "duration"
+  | "photoCount"
+  | "popularRank"
+>;
+
 export interface StoryClip {
   id: string;
   title: string;
@@ -138,4 +154,3 @@ export interface NewsDataset {
   sidebarWidgets: SidebarChannelWidget[];
   articles: NewsArticle[];
 }
-

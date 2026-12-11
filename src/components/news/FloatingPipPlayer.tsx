@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { VideoPlayer } from "@/components/news/VideoPlayer";
 
 interface FloatingPipPlayerProps {
@@ -10,20 +10,39 @@ interface FloatingPipPlayerProps {
   href: string;
 }
 
+function subscribeDesktopViewport(callback: () => void) {
+  const mediaQuery = window.matchMedia("(min-width: 1280px)");
+  mediaQuery.addEventListener("change", callback);
+  return () => mediaQuery.removeEventListener("change", callback);
+}
+
+function getDesktopViewportSnapshot(): boolean {
+  return window.matchMedia("(min-width: 1280px)").matches;
+}
+
+function getServerViewportSnapshot(): boolean {
+  return false;
+}
+
 export function FloatingPipPlayer({
   title,
   thumbnail,
   href,
 }: FloatingPipPlayerProps) {
+  const isDesktop = useSyncExternalStore(
+    subscribeDesktopViewport,
+    getDesktopViewportSnapshot,
+    getServerViewportSnapshot,
+  );
   const [isVisible, setIsVisible] = useState(true);
   const [isMinimized, setIsMinimized] = useState(false);
 
-  if (!isVisible) return null;
+  if (!isDesktop || !isVisible) return null;
 
   return (
     <aside
       aria-label="Pemutar Video Mengambang"
-      className="fixed right-4 bottom-4 z-40 hidden w-[280px] overflow-hidden rounded-card border border-border-subtle bg-night-black text-white shadow-card xl:block"
+      className="fixed right-4 bottom-4 z-40 w-[280px] overflow-hidden rounded-card border border-border-subtle bg-night-black text-white shadow-card"
     >
       <div className="flex items-center justify-between gap-2 bg-detik-blue px-3 py-2">
         <div className="flex min-w-0 items-center gap-2">

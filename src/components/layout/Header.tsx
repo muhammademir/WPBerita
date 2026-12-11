@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { HeaderControls } from "@/components/layout/HeaderControls";
-import { getNewsDataset } from "@/lib/news";
+import { getNavigationData } from "@/lib/news";
 
 export function Header() {
-  const { navChannels, subNavItems } = getNewsDataset();
+  const { navChannels, subNavItems } = getNavigationData();
 
   return (
     <header className="w-full bg-bg-card">

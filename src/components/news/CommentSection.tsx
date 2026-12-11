@@ -19,7 +19,7 @@ export function CommentSection({
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const trimmed = draft.trim();
+    const trimmed = draft.replace(/\s+/g, " ").trim().slice(0, 500);
     if (!trimmed) return;
 
     const newComment: ArticleComment = {
@@ -63,6 +63,7 @@ export function CommentSection({
         <textarea
           id="comment-input"
           rows={3}
+          maxLength={500}
           value={draft}
           onChange={(event) => setDraft(event.target.value)}
           placeholder="Tulis komentar Anda di sini..."
@@ -70,7 +71,7 @@ export function CommentSection({
         />
         <div className="mt-2 flex items-center justify-between">
           <span className="text-2xs text-fg-muted">
-            Jaga kesopanan dalam berkomentar
+            Jaga kesopanan dalam berkomentar ({draft.length}/500)
           </span>
           <button
             type="submit"

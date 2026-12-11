@@ -8,7 +8,7 @@ import { TagList } from "@/components/ui/TagList";
 import {
   getMostCommentedArticles,
   getNewsDataset,
-  getPopularArticles,
+  getPopularCardItems,
 } from "@/lib/news";
 
 interface SidebarWidgetsProps {
@@ -21,7 +21,7 @@ export function SidebarWidgets({
   showTagsAndProKontra = true,
 }: SidebarWidgetsProps) {
   const dataset = getNewsDataset();
-  const popular = getPopularArticles(5);
+  const popular = getPopularCardItems(5);
   const mostCommented = getMostCommentedArticles(3);
 
   return (
@@ -150,19 +150,8 @@ export function SidebarWidgets({
                   summary: "",
                   channel: "detikNews",
                   category: widget.title,
-                  publishedAt: "",
                   relativeTime: item.relativeTime,
-                  author: "",
-                  editorInitials: "",
                   image: item.image,
-                  imageCaption: "",
-                  likesCount: 0,
-                  commentsCount: 0,
-                  tags: [],
-                  relatedSlugs: [],
-                  tableOfContents: [],
-                  content: [],
-                  comments: [],
                 }}
               />
             ))}
@@ -172,4 +161,3 @@ export function SidebarWidgets({
     </aside>
   );
 }
-

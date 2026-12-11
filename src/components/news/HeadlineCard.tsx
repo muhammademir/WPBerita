@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { NewsArticle } from "@/types/news";
+import type { ArticleCardItem } from "@/types/news";
 
 interface HeadlineCardProps {
-  article: NewsArticle;
-  relatedArticles: NewsArticle[];
+  article: ArticleCardItem;
+  relatedArticles: ArticleCardItem[];
 }
 
 export function HeadlineCard({ article, relatedArticles }: HeadlineCardProps) {
@@ -16,6 +16,8 @@ export function HeadlineCard({ article, relatedArticles }: HeadlineCardProps) {
           alt={article.title}
           fill
           priority
+          loading="eager"
+          sizes="(max-width: 1024px) 100vw, 694px"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div
@@ -56,4 +58,3 @@ export function HeadlineCard({ article, relatedArticles }: HeadlineCardProps) {
     </section>
   );
 }
-

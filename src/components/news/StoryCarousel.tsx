@@ -35,6 +35,7 @@ export function StoryCarousel({ clips }: StoryCarouselProps) {
               src={clip.image}
               alt={clip.title}
               fill
+              sizes="(max-width: 640px) 124px, 132px"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <div

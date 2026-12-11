@@ -20,7 +20,7 @@ export function HeaderControls({
 
   const handleSearch = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const trimmed = searchQuery.trim();
+    const trimmed = searchQuery.trim().slice(0, 100);
     if (trimmed) {
       router.push(`/?q=${encodeURIComponent(trimmed)}`);
     } else {
@@ -65,6 +65,7 @@ export function HeaderControls({
             <div className="relative flex items-center">
               <input
                 type="search"
+                maxLength={100}
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
                 placeholder="Cari berita..."
@@ -156,6 +157,7 @@ export function HeaderControls({
               <div className="flex gap-2">
                 <input
                   type="search"
+                  maxLength={100}
                   value={searchQuery}
                   onChange={(event) => setSearchQuery(event.target.value)}
                   placeholder="Cari berita..."

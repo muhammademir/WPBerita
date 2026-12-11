@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import { NewsCard } from "@/components/news/NewsCard";
-import type { NewsArticle } from "@/types/news";
+import type { ArticleCardItem } from "@/types/news";
 
 interface FeedListProps {
-  articles: NewsArticle[];
+  articles: ArticleCardItem[];
   initialCount?: number;
 }
 
@@ -45,4 +45,3 @@ export function FeedList({ articles, initialCount = 6 }: FeedListProps) {
     </div>
   );
 }
-
