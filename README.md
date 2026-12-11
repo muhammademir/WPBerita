@@ -68,9 +68,6 @@ npm run start
 
 1. **Sampel Data JSON Tidak Terlampir pada Paket Brief**:
    Tautan Google Drive yang disertakan pada brief hanya mengarah ke satu file PDF tunggal (bukan folder), dan tidak terdapat lampiran atau tautan file `.json` di dalam PDF maupun file Figma. Sebagai solusi, dibuat *mock data* berformat JSON di `src/data/news.json` yang strukturnya mengikuti seluruh elemen pada desain Figma, disertai layer helper di `src/lib/news.ts` agar mudah disesuaikan bila JSON resmi tersedia.
-2. **Akses File Referensi Figma**:
-   Tautan Figma awal memerlukan izin akses akun sehingga dilakukan duplikasi ke *drafts* untuk membaca variabel warna, tipografi, dan ukuran grid secara akurat.
-
 ---
 
 ## Rencana Peningkatan ke Depannya
